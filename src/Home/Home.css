@@ -1,0 +1,11 @@
+.cover {
+  background-image: url(https://katebenson.com/wp-content/uploads/2022/06/Fashion_Product_Professional_Advertising_-Commercial_Branding_Photographer_Kate_Benson_A2B.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 600px;
+}
+.cover h1 {
+  color: black;
+  text-align: center;
+}

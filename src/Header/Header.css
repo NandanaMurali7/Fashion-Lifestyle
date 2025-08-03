@@ -1,0 +1,8 @@
+.head {
+  color: black;
+  border: 5px solid black;
+  margin-top: 50px;
+}
+.head h1 {
+  font-size: 1.7rem;
+}

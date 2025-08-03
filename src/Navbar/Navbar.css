@@ -1,0 +1,14 @@
+.navbar {
+  font-size: 20px;
+  color: #5c26b6;
+}
+
+.navb ul {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-evenly;
+}
+
+li:hover {
+  color: #8843f8;
+}

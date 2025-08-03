@@ -1,0 +1,26 @@
+.logo {
+  display: flex;
+}
+
+.form {
+  margin: 100px;
+  margin-top: 200px;
+}
+
+.form input {
+  padding: 10px 25px;
+}
+
+.form button {
+  padding: 10px 50px;
+}
+
+.form button:hover {
+  background-color: black;
+  color: white;
+}
+
+.details {
+  display: flex;
+  gap: 50px;
+}

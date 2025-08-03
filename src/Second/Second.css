@@ -1,0 +1,67 @@
+.groups {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  cursor: pointer;
+}
+
+.main h2 {
+  text-align: center;
+  font-size: 2.5rem;
+}
+.pic1 {
+  background-image: url(https://images.pexels.com/photos/17279508/pexels-photo-17279508/free-photo-of-photo-of-a-woman-wearing-a-white-dress.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+  border: 10px white solid;
+}
+.pic2 {
+  background-image: url(https://images.pexels.com/photos/16998162/pexels-photo-16998162/free-photo-of-woman-in-a-pink-gown.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+}
+.pic3 {
+  background-image: url(https://images.pexels.com/photos/8802369/pexels-photo-8802369.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+}
+.pic4 {
+  background-image: url(https://images.pexels.com/photos/1877736/pexels-photo-1877736.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+}
+.pic5 {
+  background-image: url(https://images.pexels.com/photos/8856090/pexels-photo-8856090.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+}
+.pic6 {
+  background-image: url(https://images.pexels.com/photos/16101853/pexels-photo-16101853/free-photo-of-female-model-wearing-a-green-dress-posing-against-a-wall.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+}
+.pic7 {
+  background-image: url(https://images.pexels.com/photos/17406969/pexels-photo-17406969/free-photo-of-woman-in-white-dress.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+}
+.pic8 {
+  background-image: url(https://images.pexels.com/photos/9668971/pexels-photo-9668971.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 500px;
+}

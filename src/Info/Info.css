@@ -1,0 +1,16 @@
+.final {
+  margin: 100px;
+}
+
+.main h1 {
+  text-align: center;
+  color: #5c26b6;
+}
+
+.main2 ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style-type: none;
+  cursor: pointer;
+}
